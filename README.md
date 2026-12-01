@@ -8,8 +8,10 @@ Türkiye'de ev ve işyeri hizmetleri için **tahmini fiyat aralıkları** ve **�
 
 | Dosya | İçerik |
 |---|---|
-| `veri/hizmet-fiyat-endeksi-2026-11.csv` | Kasım 2026 endeksi (CSV, UTF-8) |
-| `veri/hizmet-fiyat-endeksi-2026-11.json` | Aynı veri (JSON) |
+| `veri/hizmet-fiyat-endeksi-2026-12.csv` | Aralık 2026 endeksi (CSV, UTF-8) — güncel |
+| `veri/hizmet-fiyat-endeksi-2026-12.json` | Aynı veri (JSON) |
+| `veri/hizmet-fiyat-endeksi-2026-11.csv` | Kasım 2026 endeksi (CSV) — arşiv |
+| `veri/hizmet-fiyat-endeksi-2026-11.json` | Kasım 2026 (JSON) — arşiv |
 | `YONTEM.md` | Verinin nasıl üretildiği, eşikler ve sınırlar |
 
 ## Sütunlar
@@ -27,13 +29,17 @@ Türkiye'de ev ve işyeri hizmetleri için **tahmini fiyat aralıkları** ve **�
 
 Tahmini aralık belirli bir örnek işe aittir. Medyan ise o kategorideki bütün örnek işlerden hesaplanır; kapsamları farklı olduğu için medyan aralığın dışında kalabilir. Ayrıntı `YONTEM.md` dosyasında.
 
+## Değişiklikler
+
+- **Aralık 2026 (2026-12-01):** Organizasyon & Davet (20–50 kişilik nişan, söz ya da kına organizasyonu: 6.000–15.000 TL) ve Su Arıtma Sistemleri (bir dairede içme suyu arıtma cihazı kurulumu: 5.600–8.000 TL) için tahmini aralık eklendi. Diğer 58 kategori Kasım ile aynı.
+
 ## Kullanım ve atıf
 
 Veri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) lisanslıdır. Atıf vererek her amaçla kullanabilir, paylaşabilir ve uyarlayabilirsin.
 
 Atıf örneği:
 
-> Kaynak: Usta Pazarı, Türkiye Hizmet Fiyat Endeksi, Kasım 2026 — https://ustapazari.com/fiyat-endeksi
+> Kaynak: Usta Pazarı, Türkiye Hizmet Fiyat Endeksi, Aralık 2026 — https://ustapazari.com/fiyat-endeksi
 
 Fiyatlar tahmindir, teklif değildir. Kesin fiyat işin ayrıntısına göre değişir; ustalardan ücretsiz teklif almak için [ustapazari.com](https://ustapazari.com).
 
